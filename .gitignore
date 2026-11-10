@@ -1,3 +1,4 @@
 # Virtual environments
 venv
-pycache
+.venv/
+__pycache__/
