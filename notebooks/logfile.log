@@ -11039,3 +11039,1434 @@
 2026-11-10 13:40:51,779 - paramiko.transport - DEBUG - [chan 54] Sesch channel 54 request ok
 2026-11-10 13:40:52,680 - paramiko.transport - DEBUG - [chan 54] EOF sent (54)
 2026-11-10 13:40:52,731 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-16 14:23:50,209 - root - INFO - Logging configuration initialized.
+2026-11-16 14:28:47,702 - root - ERROR - Error occured: [Errno 110] Connection timed out
+2026-11-16 14:31:12,765 - paramiko.transport - DEBUG - starting thread (client mode): 0x2c108b50
+2026-11-16 14:31:12,766 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_3.5.1
+2026-11-16 14:31:13,107 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-16 14:31:13,107 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-16 14:31:13,119 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-16 14:31:13,120 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-16 14:31:13,120 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-16 14:31:13,120 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:31:13,120 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:31:13,120 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:31:13,120 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - kex follows: False
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-16 14:31:13,121 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-16 14:31:13,122 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-16 14:31:13,122 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-16 14:31:13,122 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-16 14:31:13,122 - paramiko.transport - DEBUG - Compression: none
+2026-11-16 14:31:13,122 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-16 14:31:13,268 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-16 14:31:13,270 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-16 14:31:13,271 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-16 14:31:13,271 - paramiko.transport - DEBUG - Adding ssh-ed25519 host key for 10.38.232.213: b'8e266b10688e1eb4a936310f4674c43d'
+2026-11-16 14:31:13,327 - paramiko.transport - DEBUG - userauth is OK
+2026-11-16 14:31:18,132 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-16 14:31:18,136 - root - INFO - Connected to 10.38.232.213
+2026-11-16 14:31:18,140 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-16 14:31:19,816 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-16 14:31:19,817 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-16 14:31:19,880 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-16 14:31:19,881 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-16 14:31:19,933 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-16 14:31:22,529 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-16 14:31:22,530 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-16 14:31:22,530 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:31:26,129 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:31:30,726 - root - DEBUG - Extracted timestamps: 2026-11-16T09:31:19.950-05:00, 2026-11-16T09:31:22.068-05:00
+2026-11-16 14:31:30,726 - root - DEBUG - Calculated loop time: 2.118 seconds
+2026-11-16 14:31:30,727 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:31:35,267 - root - INFO - 1 line(s) written to telem.csv.
+2026-11-16 14:31:44,609 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-16 14:31:56,784 - paramiko.transport - DEBUG - starting thread (client mode): 0x31ea04c0
+2026-11-16 14:31:56,785 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_3.5.1
+2026-11-16 14:31:57,089 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-16 14:31:57,090 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-16 14:31:57,102 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-16 14:31:57,102 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-16 14:31:57,103 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - kex follows: False
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - Compression: none
+2026-11-16 14:31:57,104 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-16 14:31:57,246 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-16 14:31:57,249 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-16 14:31:57,250 - paramiko.transport - DEBUG - Adding ssh-ed25519 host key for 10.38.232.213: b'8e266b10688e1eb4a936310f4674c43d'
+2026-11-16 14:31:57,251 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-16 14:31:57,294 - paramiko.transport - DEBUG - userauth is OK
+2026-11-16 14:32:02,208 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-16 14:32:02,213 - root - INFO - Connected to 10.38.232.213
+2026-11-16 14:32:02,217 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-16 14:32:03,646 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-16 14:32:03,646 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-16 14:32:03,706 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-16 14:32:03,706 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-16 14:32:03,747 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-16 14:32:06,303 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-16 14:32:06,305 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-16 14:32:06,304 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:06,307 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:06,308 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:03.729-05:00, 2026-11-16T09:32:05.797-05:00
+2026-11-16 14:32:06,310 - root - DEBUG - Calculated loop time: 2.068 seconds
+2026-11-16 14:32:06,310 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:06,312 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:06,324 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-16 14:32:06,364 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-16 14:32:06,364 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-16 14:32:06,407 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-16 14:32:08,714 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-16 14:32:08,716 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-16 14:32:08,715 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:08,717 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:08,719 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:06.390-05:00, 2026-11-16T09:32:08.272-05:00
+2026-11-16 14:32:08,719 - root - DEBUG - Calculated loop time: 1.882 seconds
+2026-11-16 14:32:08,719 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:08,720 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:08,732 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-16 14:32:08,824 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-16 14:32:08,824 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-16 14:32:08,866 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-16 14:32:11,381 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-16 14:32:11,383 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-16 14:32:11,381 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:11,386 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:11,388 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:08.865-05:00, 2026-11-16T09:32:10.948-05:00
+2026-11-16 14:32:11,388 - root - DEBUG - Calculated loop time: 2.083 seconds
+2026-11-16 14:32:11,389 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:11,392 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:11,404 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-16 14:32:11,431 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-16 14:32:11,432 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-16 14:32:11,475 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-16 14:32:13,744 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-16 14:32:13,745 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:13,748 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-16 14:32:13,751 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:13,755 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:11.464-05:00, 2026-11-16T09:32:13.329-05:00
+2026-11-16 14:32:13,756 - root - DEBUG - Calculated loop time: 1.865 seconds
+2026-11-16 14:32:13,756 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:13,759 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:13,772 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-16 14:32:13,847 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-16 14:32:13,847 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-16 14:32:13,897 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-16 14:32:16,505 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-16 14:32:16,506 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:16,510 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-16 14:32:16,512 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:16,514 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:13.919-05:00, 2026-11-16T09:32:16.088-05:00
+2026-11-16 14:32:16,515 - root - DEBUG - Calculated loop time: 2.169 seconds
+2026-11-16 14:32:16,516 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:16,519 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:16,533 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-16 14:32:16,604 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-16 14:32:16,604 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-16 14:32:16,650 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-16 14:32:18,915 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-16 14:32:18,921 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-16 14:32:18,916 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:18,924 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:18,927 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:16.622-05:00, 2026-11-16T09:32:18.481-05:00
+2026-11-16 14:32:18,927 - root - DEBUG - Calculated loop time: 1.859 seconds
+2026-11-16 14:32:18,927 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:18,929 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:18,942 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-16 14:32:19,015 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-16 14:32:19,015 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-16 14:32:19,062 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-16 14:32:21,722 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-16 14:32:21,722 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-16 14:32:21,722 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:32:21,726 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:32:21,728 - root - DEBUG - Extracted timestamps: 2026-11-16T09:32:19.042-05:00, 2026-11-16T09:32:21.183-05:00
+2026-11-16 14:32:21,728 - root - DEBUG - Calculated loop time: 2.141 seconds
+2026-11-16 14:32:21,729 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:32:21,730 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:32:21,743 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-16 14:32:21,819 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-16 14:32:21,819 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-16 14:32:21,874 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-16 14:32:23,104 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-16 14:32:23,149 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-16 14:36:50,491 - root - ERROR - Error occured: [Errno None] Unable to connect to port 22 on 10.38.232.213
+2026-11-16 14:37:01,002 - root - ERROR - Error occured: [Errno None] Unable to connect to port 22 on 10.38.232.213
+2026-11-16 14:37:19,989 - root - ERROR - Error occured: [Errno None] Unable to connect to port 22 on 10.38.232.213
+2026-11-16 14:38:32,756 - paramiko.transport - DEBUG - starting thread (client mode): 0x11d5ac40
+2026-11-16 14:38:32,757 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_3.5.1
+2026-11-16 14:38:33,049 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-16 14:38:33,050 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-16 14:38:33,062 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-16 14:38:33,062 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-16 14:38:33,062 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-16 14:38:33,062 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:38:33,062 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:38:33,062 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - kex follows: False
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-16 14:38:33,063 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-16 14:38:33,064 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-16 14:38:33,064 - paramiko.transport - DEBUG - Compression: none
+2026-11-16 14:38:33,064 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-16 14:38:33,171 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-16 14:38:33,172 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-16 14:38:33,174 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-16 14:38:33,174 - paramiko.transport - DEBUG - Adding ssh-ed25519 host key for 10.38.232.213: b'8e266b10688e1eb4a936310f4674c43d'
+2026-11-16 14:38:33,191 - paramiko.transport - DEBUG - userauth is OK
+2026-11-16 14:38:37,966 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-16 14:38:37,968 - root - INFO - Connected to 10.38.232.213
+2026-11-16 14:38:37,970 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-16 14:38:42,423 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-16 14:38:42,424 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-16 14:38:42,480 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-16 14:38:42,481 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-16 14:38:42,499 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-16 14:38:44,907 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-16 14:38:44,907 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:44,910 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-16 14:38:44,911 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:44,913 - root - DEBUG - Extracted timestamps: 2026-11-16T09:33:52.018-05:00, 2026-11-16T09:33:54.007-05:00
+2026-11-16 14:38:44,913 - root - DEBUG - Calculated loop time: 1.989 seconds
+2026-11-16 14:38:44,913 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:44,915 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:44,927 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-16 14:38:44,954 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-16 14:38:44,954 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-16 14:38:44,968 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-16 14:38:47,193 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-16 14:38:47,194 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-16 14:38:47,193 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:47,197 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:47,199 - root - DEBUG - Extracted timestamps: 2026-11-16T09:33:54.462-05:00, 2026-11-16T09:33:56.272-05:00
+2026-11-16 14:38:47,201 - root - DEBUG - Calculated loop time: 1.810 seconds
+2026-11-16 14:38:47,201 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:47,205 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:47,219 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-16 14:38:47,260 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-16 14:38:47,261 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-16 14:38:47,276 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-16 14:38:49,537 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-16 14:38:49,539 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-16 14:38:49,538 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:49,544 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:49,546 - root - DEBUG - Extracted timestamps: 2026-11-16T09:33:56.758-05:00, 2026-11-16T09:33:58.593-05:00
+2026-11-16 14:38:49,547 - root - DEBUG - Calculated loop time: 1.835 seconds
+2026-11-16 14:38:49,547 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:49,551 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:49,564 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-16 14:38:49,577 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-16 14:38:49,578 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-16 14:38:49,590 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-16 14:38:51,781 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-16 14:38:51,784 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-16 14:38:51,782 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:51,789 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:51,792 - root - DEBUG - Extracted timestamps: 2026-11-16T09:33:59.073-05:00, 2026-11-16T09:34:00.868-05:00
+2026-11-16 14:38:51,793 - root - DEBUG - Calculated loop time: 1.795 seconds
+2026-11-16 14:38:51,793 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:51,796 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:51,808 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-16 14:38:51,853 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-16 14:38:51,853 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-16 14:38:51,867 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-16 14:38:54,195 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-16 14:38:54,201 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-16 14:38:54,196 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:54,203 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:54,206 - root - DEBUG - Extracted timestamps: 2026-11-16T09:34:01.350-05:00, 2026-11-16T09:38:53.785-05:00
+2026-11-16 14:38:54,207 - root - DEBUG - Calculated loop time: 292.435 seconds
+2026-11-16 14:38:54,207 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:54,211 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:54,226 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-16 14:38:54,281 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-16 14:38:54,281 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-16 14:38:54,295 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-16 14:38:56,601 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-16 14:38:56,602 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-16 14:38:56,602 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:56,605 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:56,607 - root - DEBUG - Extracted timestamps: 2026-11-16T09:38:54.291-05:00, 2026-11-16T09:38:56.125-05:00
+2026-11-16 14:38:56,607 - root - DEBUG - Calculated loop time: 1.834 seconds
+2026-11-16 14:38:56,607 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:56,609 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:56,622 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-16 14:38:56,682 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-16 14:38:56,682 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-16 14:38:56,701 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-16 14:38:59,574 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-16 14:38:59,575 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:38:59,578 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-16 14:38:59,581 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:38:59,585 - root - DEBUG - Extracted timestamps: 2026-11-16T09:38:56.687-05:00, 2026-11-16T09:38:59.110-05:00
+2026-11-16 14:38:59,585 - root - DEBUG - Calculated loop time: 2.423 seconds
+2026-11-16 14:38:59,585 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:38:59,589 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:38:59,604 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-16 14:38:59,618 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-16 14:38:59,619 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-16 14:38:59,631 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-16 14:39:02,029 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-16 14:39:02,029 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-16 14:39:02,030 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:02,034 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:02,036 - root - DEBUG - Extracted timestamps: 2026-11-16T09:38:59.630-05:00, 2026-11-16T09:39:01.565-05:00
+2026-11-16 14:39:02,036 - root - DEBUG - Calculated loop time: 1.935 seconds
+2026-11-16 14:39:02,038 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:02,041 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:02,056 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-16 14:39:02,105 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-16 14:39:02,105 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-16 14:39:02,126 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-16 14:39:04,589 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-16 14:39:04,591 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-16 14:39:04,590 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:04,595 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:04,598 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:02.123-05:00, 2026-11-16T09:39:04.170-05:00
+2026-11-16 14:39:04,598 - root - DEBUG - Calculated loop time: 2.047 seconds
+2026-11-16 14:39:04,598 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:04,602 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:04,615 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-16 14:39:04,628 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-16 14:39:04,628 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-16 14:39:04,648 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-16 14:39:07,046 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-16 14:39:07,048 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-16 14:39:07,047 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:07,052 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:07,055 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:04.649-05:00, 2026-11-16T09:39:06.619-05:00
+2026-11-16 14:39:07,056 - root - DEBUG - Calculated loop time: 1.970 seconds
+2026-11-16 14:39:07,057 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:07,061 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:07,076 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-16 14:39:07,110 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-16 14:39:07,110 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-16 14:39:07,123 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-16 14:39:09,884 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-16 14:39:09,885 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-16 14:39:09,884 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:09,888 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:09,889 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:07.156-05:00, 2026-11-16T09:39:09.474-05:00
+2026-11-16 14:39:09,891 - root - DEBUG - Calculated loop time: 2.318 seconds
+2026-11-16 14:39:09,892 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:09,895 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:09,909 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-16 14:39:09,922 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-16 14:39:09,923 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-16 14:39:09,937 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-16 14:39:12,270 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-16 14:39:12,271 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-16 14:39:12,272 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:12,274 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:12,276 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:09.939-05:00, 2026-11-16T09:39:11.830-05:00
+2026-11-16 14:39:12,277 - root - DEBUG - Calculated loop time: 1.891 seconds
+2026-11-16 14:39:12,277 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:12,281 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:12,295 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-16 14:39:12,357 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-16 14:39:12,358 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-16 14:39:12,378 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-16 14:39:14,931 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-16 14:39:14,931 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-16 14:39:14,932 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:14,935 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:14,937 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:12.425-05:00, 2026-11-16T09:39:14.524-05:00
+2026-11-16 14:39:14,937 - root - DEBUG - Calculated loop time: 2.099 seconds
+2026-11-16 14:39:14,937 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:14,942 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:14,956 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-16 14:39:14,970 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-16 14:39:14,970 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-16 14:39:14,985 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-16 14:39:17,389 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-16 14:39:17,392 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-16 14:39:17,389 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:17,394 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:17,397 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:14.997-05:00, 2026-11-16T09:39:16.929-05:00
+2026-11-16 14:39:17,398 - root - DEBUG - Calculated loop time: 1.932 seconds
+2026-11-16 14:39:17,398 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:17,401 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:17,414 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-16 14:39:17,464 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-16 14:39:17,464 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-16 14:39:17,484 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-16 14:39:19,948 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-16 14:39:19,949 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-16 14:39:19,949 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:19,952 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:19,953 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:17.523-05:00, 2026-11-16T09:39:19.509-05:00
+2026-11-16 14:39:19,953 - root - DEBUG - Calculated loop time: 1.986 seconds
+2026-11-16 14:39:19,953 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:19,956 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:19,968 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-16 14:39:19,987 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-16 14:39:19,987 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-16 14:39:20,003 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-16 14:39:22,512 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-16 14:39:22,513 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-16 14:39:22,514 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:22,518 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:22,521 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:20.008-05:00, 2026-11-16T09:39:21.999-05:00
+2026-11-16 14:39:22,521 - root - DEBUG - Calculated loop time: 1.991 seconds
+2026-11-16 14:39:22,521 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:22,525 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:22,538 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-16 14:39:22,625 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-16 14:39:22,626 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-16 14:39:22,638 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-16 14:39:25,071 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-16 14:39:25,071 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:25,075 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-16 14:39:25,077 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:25,081 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:22.671-05:00, 2026-11-16T09:39:24.656-05:00
+2026-11-16 14:39:25,083 - root - DEBUG - Calculated loop time: 1.985 seconds
+2026-11-16 14:39:25,084 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:25,088 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:25,102 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-16 14:39:25,148 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-16 14:39:25,148 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-16 14:39:25,177 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-16 14:39:27,630 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-16 14:39:27,634 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-16 14:39:27,631 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:27,637 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:27,639 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:25.176-05:00, 2026-11-16T09:39:27.124-05:00
+2026-11-16 14:39:27,640 - root - DEBUG - Calculated loop time: 1.948 seconds
+2026-11-16 14:39:27,640 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:27,644 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:27,658 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-16 14:39:27,703 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-16 14:39:27,703 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-16 14:39:27,745 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-16 14:39:30,126 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-16 14:39:30,126 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:30,129 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-16 14:39:30,130 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:30,134 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:27.736-05:00, 2026-11-16T09:39:29.714-05:00
+2026-11-16 14:39:30,136 - root - DEBUG - Calculated loop time: 1.978 seconds
+2026-11-16 14:39:30,136 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:30,140 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:30,153 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-16 14:39:30,220 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-16 14:39:30,220 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-16 14:39:30,274 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-16 14:39:32,770 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-16 14:39:32,772 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-16 14:39:32,770 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:32,773 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:32,775 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:30.271-05:00, 2026-11-16T09:39:32.269-05:00
+2026-11-16 14:39:32,775 - root - DEBUG - Calculated loop time: 1.998 seconds
+2026-11-16 14:39:32,775 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:32,776 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:32,788 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-16 14:39:32,877 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-16 14:39:32,877 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-16 14:39:32,926 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-16 14:39:35,284 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-16 14:39:35,285 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-16 14:39:35,284 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:35,290 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:35,293 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:32.912-05:00, 2026-11-16T09:39:34.854-05:00
+2026-11-16 14:39:35,293 - root - DEBUG - Calculated loop time: 1.942 seconds
+2026-11-16 14:39:35,294 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:35,297 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:35,311 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-16 14:39:35,379 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-16 14:39:35,380 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-16 14:39:35,405 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-16 14:39:37,893 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-16 14:39:37,894 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-16 14:39:37,893 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:37,897 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:37,899 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:35.407-05:00, 2026-11-16T09:39:37.414-05:00
+2026-11-16 14:39:37,900 - root - DEBUG - Calculated loop time: 2.007 seconds
+2026-11-16 14:39:37,901 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:37,905 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:37,918 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-16 14:39:37,993 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-16 14:39:37,993 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-16 14:39:38,043 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-16 14:39:40,758 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-16 14:39:40,762 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-16 14:39:40,758 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:40,766 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:40,769 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:38.041-05:00, 2026-11-16T09:39:40.207-05:00
+2026-11-16 14:39:40,769 - root - DEBUG - Calculated loop time: 2.166 seconds
+2026-11-16 14:39:40,770 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:40,775 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:40,789 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-16 14:39:40,824 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-16 14:39:40,825 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-16 14:39:40,911 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-16 14:39:43,420 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-16 14:39:43,421 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-16 14:39:43,420 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:43,423 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:43,424 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:40.878-05:00, 2026-11-16T09:39:42.944-05:00
+2026-11-16 14:39:43,425 - root - DEBUG - Calculated loop time: 2.066 seconds
+2026-11-16 14:39:43,425 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:43,427 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:43,438 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-16 14:39:43,520 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-16 14:39:43,520 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-16 14:39:43,541 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-16 14:39:45,979 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-16 14:39:45,979 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:39:45,983 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-16 14:39:45,983 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:39:45,986 - root - DEBUG - Extracted timestamps: 2026-11-16T09:39:43.562-05:00, 2026-11-16T09:39:45.514-05:00
+2026-11-16 14:39:45,986 - root - DEBUG - Calculated loop time: 1.952 seconds
+2026-11-16 14:39:45,986 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:39:45,989 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:39:46,001 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-16 14:39:46,049 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-16 14:39:46,049 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-16 14:39:46,134 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-16 14:39:47,651 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-16 14:39:47,698 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-16 14:39:53,967 - paramiko.transport - DEBUG - starting thread (client mode): 0x11c9cbe0
+2026-11-16 14:39:53,968 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_3.5.1
+2026-11-16 14:39:54,276 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-16 14:39:54,277 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-16 14:39:54,293 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 14:39:54,294 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-16 14:39:54,295 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-16 14:39:54,295 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-16 14:39:54,295 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-16 14:39:54,295 - paramiko.transport - DEBUG - kex follows: False
+2026-11-16 14:39:54,295 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-16 14:39:54,295 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-16 14:39:54,296 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-16 14:39:54,296 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-16 14:39:54,296 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-16 14:39:54,296 - paramiko.transport - DEBUG - Compression: none
+2026-11-16 14:39:54,296 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-16 14:39:54,481 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-16 14:39:54,481 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-16 14:39:54,482 - paramiko.transport - DEBUG - Adding ssh-ed25519 host key for 10.38.232.213: b'8e266b10688e1eb4a936310f4674c43d'
+2026-11-16 14:39:54,482 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-16 14:39:54,528 - paramiko.transport - DEBUG - userauth is OK
+2026-11-16 14:39:59,394 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-16 14:39:59,397 - root - INFO - Connected to 10.38.232.213
+2026-11-16 14:39:59,401 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-16 14:40:03,900 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-16 14:40:03,901 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-16 14:40:03,962 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-16 14:40:03,962 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-16 14:40:04,009 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-16 14:40:06,323 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-16 14:40:06,325 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-16 14:40:06,324 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:06,328 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:06,331 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:03.988-05:00, 2026-11-16T09:40:05.898-05:00
+2026-11-16 14:40:06,333 - root - DEBUG - Calculated loop time: 1.910 seconds
+2026-11-16 14:40:06,333 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:06,337 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:06,351 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-16 14:40:06,402 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-16 14:40:06,402 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-16 14:40:06,419 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-16 14:40:08,884 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-16 14:40:08,885 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:08,888 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-16 14:40:08,890 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:08,894 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:06.464-05:00, 2026-11-16T09:40:08.454-05:00
+2026-11-16 14:40:08,895 - root - DEBUG - Calculated loop time: 1.990 seconds
+2026-11-16 14:40:08,895 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:08,899 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:08,912 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-16 14:40:09,018 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-16 14:40:09,018 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-16 14:40:09,035 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-16 14:40:11,524 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-16 14:40:11,525 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-16 14:40:11,524 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:11,528 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:11,530 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:09.039-05:00, 2026-11-16T09:40:11.044-05:00
+2026-11-16 14:40:11,530 - root - DEBUG - Calculated loop time: 2.005 seconds
+2026-11-16 14:40:11,530 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:11,531 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:11,543 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-16 14:40:11,589 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-16 14:40:11,589 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-16 14:40:11,632 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-16 14:40:14,243 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-16 14:40:14,244 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-16 14:40:14,243 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:14,248 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:14,253 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:11.631-05:00, 2026-11-16T09:40:13.614-05:00
+2026-11-16 14:40:14,253 - root - DEBUG - Calculated loop time: 1.983 seconds
+2026-11-16 14:40:14,254 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:14,257 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:14,272 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-16 14:40:14,310 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-16 14:40:14,310 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-16 14:40:14,361 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-16 14:40:16,802 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-16 14:40:16,804 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-16 14:40:16,803 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:16,808 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:16,810 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:14.364-05:00, 2026-11-16T09:40:16.362-05:00
+2026-11-16 14:40:16,812 - root - DEBUG - Calculated loop time: 1.998 seconds
+2026-11-16 14:40:16,812 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:16,816 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:16,830 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-16 14:40:16,906 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-16 14:40:16,906 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-16 14:40:16,954 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-16 14:40:19,311 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-16 14:40:19,312 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-16 14:40:19,312 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:19,315 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:19,316 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:16.948-05:00, 2026-11-16T09:40:18.913-05:00
+2026-11-16 14:40:19,316 - root - DEBUG - Calculated loop time: 1.965 seconds
+2026-11-16 14:40:19,317 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:19,318 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:19,330 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-16 14:40:19,412 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-16 14:40:19,413 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-16 14:40:19,446 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-16 14:40:21,876 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-16 14:40:21,879 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-16 14:40:21,876 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:21,880 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:21,882 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:19.443-05:00, 2026-11-16T09:40:21.464-05:00
+2026-11-16 14:40:21,882 - root - DEBUG - Calculated loop time: 2.021 seconds
+2026-11-16 14:40:21,882 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:21,884 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:21,896 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-16 14:40:21,981 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-16 14:40:21,982 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-16 14:40:22,027 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-16 14:40:24,482 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-16 14:40:24,483 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-16 14:40:24,484 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:24,487 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:24,490 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:22.026-05:00, 2026-11-16T09:40:23.974-05:00
+2026-11-16 14:40:24,490 - root - DEBUG - Calculated loop time: 1.948 seconds
+2026-11-16 14:40:24,491 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:24,494 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:24,509 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-16 14:40:24,633 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-16 14:40:24,633 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-16 14:40:24,654 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-16 14:40:27,107 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-16 14:40:27,108 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-16 14:40:27,109 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:27,112 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:27,114 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:24.663-05:00, 2026-11-16T09:40:26.694-05:00
+2026-11-16 14:40:27,115 - root - DEBUG - Calculated loop time: 2.031 seconds
+2026-11-16 14:40:27,115 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:27,119 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:27,134 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-16 14:40:27,157 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-16 14:40:27,158 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-16 14:40:27,202 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-16 14:40:29,806 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-16 14:40:29,806 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:29,808 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-16 14:40:29,809 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:29,811 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:27.235-05:00, 2026-11-16T09:40:29.184-05:00
+2026-11-16 14:40:29,811 - root - DEBUG - Calculated loop time: 1.949 seconds
+2026-11-16 14:40:29,811 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:29,812 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:29,824 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-16 14:40:29,912 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-16 14:40:29,912 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-16 14:40:29,967 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-16 14:40:32,371 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-16 14:40:32,373 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-16 14:40:32,372 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:32,378 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:32,380 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:29.942-05:00, 2026-11-16T09:40:31.934-05:00
+2026-11-16 14:40:32,380 - root - DEBUG - Calculated loop time: 1.992 seconds
+2026-11-16 14:40:32,381 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:32,384 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:32,398 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-16 14:40:32,468 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-16 14:40:32,468 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-16 14:40:32,482 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-16 14:40:34,927 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-16 14:40:34,929 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-16 14:40:34,927 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:34,931 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:34,933 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:32.509-05:00, 2026-11-16T09:40:34.454-05:00
+2026-11-16 14:40:34,934 - root - DEBUG - Calculated loop time: 1.945 seconds
+2026-11-16 14:40:34,934 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:34,939 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:34,954 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-16 14:40:35,055 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-16 14:40:35,055 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-16 14:40:35,086 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-16 14:40:37,752 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-16 14:40:37,753 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:37,755 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-16 14:40:37,756 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:37,758 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:35.117-05:00, 2026-11-16T09:40:37.302-05:00
+2026-11-16 14:40:37,759 - root - DEBUG - Calculated loop time: 2.185 seconds
+2026-11-16 14:40:37,759 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:37,761 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:37,773 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-16 14:40:37,894 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-16 14:40:37,894 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-16 14:40:37,955 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-16 14:40:40,252 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-16 14:40:40,252 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-16 14:40:40,253 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:40,256 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:40,259 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:37.931-05:00, 2026-11-16T09:40:39.813-05:00
+2026-11-16 14:40:40,259 - root - DEBUG - Calculated loop time: 1.882 seconds
+2026-11-16 14:40:40,259 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:40,263 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:40,277 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-16 14:40:40,368 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-16 14:40:40,368 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-16 14:40:40,420 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-16 14:40:43,018 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-16 14:40:43,018 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:43,021 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-16 14:40:43,023 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:43,026 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:40.447-05:00, 2026-11-16T09:40:42.534-05:00
+2026-11-16 14:40:43,027 - root - DEBUG - Calculated loop time: 2.087 seconds
+2026-11-16 14:40:43,028 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:43,030 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:43,043 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-16 14:40:43,080 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-16 14:40:43,081 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-16 14:40:43,128 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-16 14:40:45,576 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-16 14:40:45,577 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:45,580 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-16 14:40:45,583 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:45,587 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:43.099-05:00, 2026-11-16T09:40:45.044-05:00
+2026-11-16 14:40:45,588 - root - DEBUG - Calculated loop time: 1.945 seconds
+2026-11-16 14:40:45,588 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:45,591 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:45,604 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-16 14:40:45,726 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-16 14:40:45,726 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-16 14:40:45,745 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-16 14:40:48,241 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-16 14:40:48,245 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-16 14:40:48,241 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:48,247 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:48,252 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:45.776-05:00, 2026-11-16T09:40:47.774-05:00
+2026-11-16 14:40:48,252 - root - DEBUG - Calculated loop time: 1.998 seconds
+2026-11-16 14:40:48,253 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:48,256 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:48,270 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-16 14:40:48,302 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-16 14:40:48,303 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-16 14:40:48,339 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-16 14:40:50,798 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-16 14:40:50,799 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-16 14:40:50,799 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:50,803 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:50,805 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:48.332-05:00, 2026-11-16T09:40:50.272-05:00
+2026-11-16 14:40:50,805 - root - DEBUG - Calculated loop time: 1.940 seconds
+2026-11-16 14:40:50,805 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:50,811 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:50,826 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-16 14:40:50,868 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-16 14:40:50,868 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-16 14:40:50,988 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-16 14:40:53,459 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-16 14:40:53,460 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:53,462 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-16 14:40:53,463 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:53,465 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:50.952-05:00, 2026-11-16T09:40:52.934-05:00
+2026-11-16 14:40:53,465 - root - DEBUG - Calculated loop time: 1.982 seconds
+2026-11-16 14:40:53,465 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:53,467 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:53,480 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-16 14:40:53,555 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-16 14:40:53,555 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-16 14:40:53,636 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-16 14:40:56,123 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-16 14:40:56,123 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:56,126 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-16 14:40:56,127 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:56,131 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:53.634-05:00, 2026-11-16T09:40:55.614-05:00
+2026-11-16 14:40:56,131 - root - DEBUG - Calculated loop time: 1.980 seconds
+2026-11-16 14:40:56,131 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:56,135 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:56,148 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-16 14:40:56,235 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-16 14:40:56,235 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-16 14:40:56,290 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-16 14:40:58,788 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-16 14:40:58,789 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-16 14:40:58,789 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:40:58,794 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:40:58,795 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:56.304-05:00, 2026-11-16T09:40:58.255-05:00
+2026-11-16 14:40:58,797 - root - DEBUG - Calculated loop time: 1.951 seconds
+2026-11-16 14:40:58,797 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:40:58,800 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:40:58,812 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-16 14:40:58,892 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-16 14:40:58,892 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-16 14:40:58,944 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-16 14:41:01,414 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-16 14:41:01,415 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-16 14:41:01,416 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:41:01,418 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:41:01,422 - root - DEBUG - Extracted timestamps: 2026-11-16T09:40:58.926-05:00, 2026-11-16T09:41:00.944-05:00
+2026-11-16 14:41:01,423 - root - DEBUG - Calculated loop time: 2.018 seconds
+2026-11-16 14:41:01,423 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:41:01,426 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:41:01,440 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-16 14:41:01,486 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-16 14:41:01,487 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-16 14:41:01,506 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-16 14:41:04,161 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-16 14:41:04,163 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-16 14:41:04,161 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:41:04,166 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:41:04,171 - root - DEBUG - Extracted timestamps: 2026-11-16T09:41:01.534-05:00, 2026-11-16T09:41:03.613-05:00
+2026-11-16 14:41:04,171 - root - DEBUG - Calculated loop time: 2.079 seconds
+2026-11-16 14:41:04,171 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:41:04,174 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:41:04,188 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-16 14:41:04,234 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-16 14:41:04,234 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-16 14:41:04,315 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-16 14:41:07,028 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-16 14:41:07,028 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-16 14:41:07,029 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:41:07,033 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:41:07,036 - root - DEBUG - Extracted timestamps: 2026-11-16T09:41:04.288-05:00, 2026-11-16T09:41:06.363-05:00
+2026-11-16 14:41:07,036 - root - DEBUG - Calculated loop time: 2.075 seconds
+2026-11-16 14:41:07,036 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:41:07,040 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:41:07,054 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-16 14:41:07,160 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-16 14:41:07,160 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-16 14:41:07,174 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-16 14:41:09,537 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-16 14:41:09,538 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:41:09,543 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-16 14:41:09,544 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:41:09,546 - root - DEBUG - Extracted timestamps: 2026-11-16T09:41:07.212-05:00, 2026-11-16T09:41:09.104-05:00
+2026-11-16 14:41:09,547 - root - DEBUG - Calculated loop time: 1.892 seconds
+2026-11-16 14:41:09,549 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:41:09,553 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:41:09,568 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-16 14:41:09,602 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-16 14:41:09,602 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-16 14:41:09,640 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-16 14:41:12,162 - paramiko.transport - DEBUG - [chan 25] EOF received (25)
+2026-11-16 14:41:12,166 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-16 14:41:12,162 - root - INFO - Output collected from remote command: /home/pi/CubeSatSim/telem
+2026-11-16 14:41:12,167 - root - INFO - Sanitized 10 data lines.
+2026-11-16 14:41:12,169 - root - DEBUG - Extracted timestamps: 2026-11-16T09:41:09.653-05:00, 2026-11-16T09:41:11.756-05:00
+2026-11-16 14:41:12,169 - root - DEBUG - Calculated loop time: 2.103 seconds
+2026-11-16 14:41:12,169 - root - INFO - Successfully parsed 9 telemetry data lines.
+2026-11-16 14:41:12,171 - root - INFO - 1 line(s) written to ../measurements/TEST_init_2.csv.
+2026-11-16 14:41:12,184 - paramiko.transport - DEBUG - [chan 26] Max packet in: 32768 bytes
+2026-11-16 14:41:12,304 - paramiko.transport - DEBUG - [chan 26] Max packet out: 32768 bytes
+2026-11-16 14:41:12,304 - paramiko.transport - DEBUG - Secsh channel 26 opened.
+2026-11-16 14:41:12,356 - paramiko.transport - DEBUG - [chan 26] Sesch channel 26 request ok
+2026-11-16 14:41:12,651 - paramiko.transport - DEBUG - [chan 26] EOF sent (26)
+2026-11-16 14:41:12,719 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-16 15:12:46,781 - matplotlib - DEBUG - matplotlib data path: /home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data
+2026-11-16 15:12:46,791 - matplotlib - DEBUG - CONFIGDIR=/home/mclotuche/.config/matplotlib
+2026-11-16 15:12:46,793 - matplotlib - DEBUG - interactive is False
+2026-11-16 15:12:46,794 - matplotlib - DEBUG - platform is linux
+2026-11-16 15:12:46,867 - matplotlib - DEBUG - CACHEDIR=/home/mclotuche/.cache/matplotlib
+2026-11-16 15:12:46,868 - matplotlib.font_manager - DEBUG - Using fontManager instance from /home/mclotuche/.cache/matplotlib/fontlist-v330.json
+2026-11-16 15:12:47,624 - paramiko.transport - DEBUG - starting thread (client mode): 0xe8ad1220
+2026-11-16 15:12:47,625 - paramiko.transport - DEBUG - Local version/idstring: SSH-2.0-paramiko_3.5.1
+2026-11-16 15:12:47,907 - paramiko.transport - DEBUG - Remote version/idstring: SSH-2.0-OpenSSH_8.4p1 Raspbian-5+b1
+2026-11-16 15:12:47,908 - paramiko.transport - INFO - Connected (version 2.0, client OpenSSH_8.4p1)
+2026-11-16 15:12:47,924 - paramiko.transport - DEBUG - === Key exchange possibilities ===
+2026-11-16 15:12:47,924 - paramiko.transport - DEBUG - kex algos: curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256, diffie-hellman-group16-sha512, diffie-hellman-group18-sha512, diffie-hellman-group14-sha256
+2026-11-16 15:12:47,924 - paramiko.transport - DEBUG - server key: rsa-sha2-512, rsa-sha2-256, ssh-rsa, ecdsa-sha2-nistp256, ssh-ed25519
+2026-11-16 15:12:47,924 - paramiko.transport - DEBUG - client encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 15:12:47,925 - paramiko.transport - DEBUG - server encrypt: chacha20-poly1305@openssh.com, aes128-ctr, aes192-ctr, aes256-ctr, aes128-gcm@openssh.com, aes256-gcm@openssh.com
+2026-11-16 15:12:47,925 - paramiko.transport - DEBUG - client mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 15:12:47,925 - paramiko.transport - DEBUG - server mac: umac-64-etm@openssh.com, umac-128-etm@openssh.com, hmac-sha2-256-etm@openssh.com, hmac-sha2-512-etm@openssh.com, hmac-sha1-etm@openssh.com, umac-64@openssh.com, umac-128@openssh.com, hmac-sha2-256, hmac-sha2-512, hmac-sha1
+2026-11-16 15:12:47,925 - paramiko.transport - DEBUG - client compress: none, zlib@openssh.com
+2026-11-16 15:12:47,925 - paramiko.transport - DEBUG - server compress: none, zlib@openssh.com
+2026-11-16 15:12:47,925 - paramiko.transport - DEBUG - client lang: <none>
+2026-11-16 15:12:47,926 - paramiko.transport - DEBUG - server lang: <none>
+2026-11-16 15:12:47,926 - paramiko.transport - DEBUG - kex follows: False
+2026-11-16 15:12:47,926 - paramiko.transport - DEBUG - === Key exchange agreements ===
+2026-11-16 15:12:47,926 - paramiko.transport - DEBUG - Kex: curve25519-sha256@libssh.org
+2026-11-16 15:12:47,927 - paramiko.transport - DEBUG - HostKey: ssh-ed25519
+2026-11-16 15:12:47,927 - paramiko.transport - DEBUG - Cipher: aes128-ctr
+2026-11-16 15:12:47,927 - paramiko.transport - DEBUG - MAC: hmac-sha2-256
+2026-11-16 15:12:47,927 - paramiko.transport - DEBUG - Compression: none
+2026-11-16 15:12:47,928 - paramiko.transport - DEBUG - === End of kex handshake ===
+2026-11-16 15:12:48,036 - paramiko.transport - DEBUG - kex engine KexCurve25519 specified hash_algo <built-in function openssl_sha256>
+2026-11-16 15:12:48,038 - paramiko.transport - DEBUG - Switch to new keys ...
+2026-11-16 15:12:48,040 - paramiko.transport - DEBUG - Got EXT_INFO: {'server-sig-algs': b'ssh-ed25519,sk-ssh-ed25519@openssh.com,ssh-rsa,rsa-sha2-256,rsa-sha2-512,ssh-dss,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com'}
+2026-11-16 15:12:48,041 - paramiko.transport - DEBUG - Adding ssh-ed25519 host key for 10.38.232.213: b'8e266b10688e1eb4a936310f4674c43d'
+2026-11-16 15:12:48,055 - paramiko.transport - DEBUG - userauth is OK
+2026-11-16 15:12:52,822 - paramiko.transport - INFO - Authentication (password) successful!
+2026-11-16 15:12:52,824 - root - INFO - Connected to 10.38.232.213
+2026-11-16 15:12:52,828 - paramiko.transport - DEBUG - [chan 0] Max packet in: 32768 bytes
+2026-11-16 15:12:57,126 - paramiko.transport - DEBUG - Received global request "hostkeys-00@openssh.com"
+2026-11-16 15:12:57,126 - paramiko.transport - DEBUG - Rejecting "hostkeys-00@openssh.com" global request from server.
+2026-11-16 15:12:57,185 - paramiko.transport - DEBUG - [chan 0] Max packet out: 32768 bytes
+2026-11-16 15:12:57,186 - paramiko.transport - DEBUG - Secsh channel 0 opened.
+2026-11-16 15:12:57,206 - paramiko.transport - DEBUG - [chan 0] Sesch channel 0 request ok
+2026-11-16 15:12:59,478 - paramiko.transport - DEBUG - [chan 0] EOF received (0)
+2026-11-16 15:12:59,479 - paramiko.transport - DEBUG - [chan 0] EOF sent (0)
+2026-11-16 15:12:59,480 - paramiko.transport - DEBUG - [chan 1] Max packet in: 32768 bytes
+2026-11-16 15:12:59,504 - paramiko.transport - DEBUG - [chan 1] Max packet out: 32768 bytes
+2026-11-16 15:12:59,504 - paramiko.transport - DEBUG - Secsh channel 1 opened.
+2026-11-16 15:12:59,519 - paramiko.transport - DEBUG - [chan 1] Sesch channel 1 request ok
+2026-11-16 15:13:02,040 - paramiko.transport - DEBUG - [chan 1] EOF received (1)
+2026-11-16 15:13:02,041 - paramiko.transport - DEBUG - [chan 1] EOF sent (1)
+2026-11-16 15:13:02,043 - paramiko.transport - DEBUG - [chan 2] Max packet in: 32768 bytes
+2026-11-16 15:13:02,117 - paramiko.transport - DEBUG - [chan 2] Max packet out: 32768 bytes
+2026-11-16 15:13:02,118 - paramiko.transport - DEBUG - Secsh channel 2 opened.
+2026-11-16 15:13:02,140 - paramiko.transport - DEBUG - [chan 2] Sesch channel 2 request ok
+2026-11-16 15:13:04,326 - paramiko.transport - DEBUG - [chan 2] EOF received (2)
+2026-11-16 15:13:04,327 - paramiko.transport - DEBUG - [chan 2] EOF sent (2)
+2026-11-16 15:13:04,329 - paramiko.transport - DEBUG - [chan 3] Max packet in: 32768 bytes
+2026-11-16 15:13:04,349 - paramiko.transport - DEBUG - [chan 3] Max packet out: 32768 bytes
+2026-11-16 15:13:04,350 - paramiko.transport - DEBUG - Secsh channel 3 opened.
+2026-11-16 15:13:04,366 - paramiko.transport - DEBUG - [chan 3] Sesch channel 3 request ok
+2026-11-16 15:13:06,954 - paramiko.transport - DEBUG - [chan 3] EOF received (3)
+2026-11-16 15:13:06,955 - paramiko.transport - DEBUG - [chan 3] EOF sent (3)
+2026-11-16 15:13:06,956 - paramiko.transport - DEBUG - [chan 4] Max packet in: 32768 bytes
+2026-11-16 15:13:07,033 - paramiko.transport - DEBUG - [chan 4] Max packet out: 32768 bytes
+2026-11-16 15:13:07,033 - paramiko.transport - DEBUG - Secsh channel 4 opened.
+2026-11-16 15:13:07,047 - paramiko.transport - DEBUG - [chan 4] Sesch channel 4 request ok
+2026-11-16 15:13:09,413 - paramiko.transport - DEBUG - [chan 4] EOF received (4)
+2026-11-16 15:13:09,414 - paramiko.transport - DEBUG - [chan 4] EOF sent (4)
+2026-11-16 15:13:09,415 - paramiko.transport - DEBUG - [chan 5] Max packet in: 32768 bytes
+2026-11-16 15:13:09,440 - paramiko.transport - DEBUG - [chan 5] Max packet out: 32768 bytes
+2026-11-16 15:13:09,441 - paramiko.transport - DEBUG - Secsh channel 5 opened.
+2026-11-16 15:13:09,456 - paramiko.transport - DEBUG - [chan 5] Sesch channel 5 request ok
+2026-11-16 15:13:11,767 - paramiko.transport - DEBUG - [chan 5] EOF received (5)
+2026-11-16 15:13:11,768 - paramiko.transport - DEBUG - [chan 5] EOF sent (5)
+2026-11-16 15:13:11,770 - paramiko.transport - DEBUG - [chan 6] Max packet in: 32768 bytes
+2026-11-16 15:13:11,846 - paramiko.transport - DEBUG - [chan 6] Max packet out: 32768 bytes
+2026-11-16 15:13:11,846 - paramiko.transport - DEBUG - Secsh channel 6 opened.
+2026-11-16 15:13:11,862 - paramiko.transport - DEBUG - [chan 6] Sesch channel 6 request ok
+2026-11-16 15:13:14,122 - paramiko.transport - DEBUG - [chan 6] EOF received (6)
+2026-11-16 15:13:14,123 - paramiko.transport - DEBUG - [chan 6] EOF sent (6)
+2026-11-16 15:13:14,124 - paramiko.transport - DEBUG - [chan 7] Max packet in: 32768 bytes
+2026-11-16 15:13:14,149 - paramiko.transport - DEBUG - [chan 7] Max packet out: 32768 bytes
+2026-11-16 15:13:14,149 - paramiko.transport - DEBUG - Secsh channel 7 opened.
+2026-11-16 15:13:14,166 - paramiko.transport - DEBUG - [chan 7] Sesch channel 7 request ok
+2026-11-16 15:13:16,502 - paramiko.transport - DEBUG - [chan 7] EOF received (7)
+2026-11-16 15:13:16,502 - paramiko.transport - DEBUG - [chan 7] EOF sent (7)
+2026-11-16 15:13:16,503 - paramiko.transport - DEBUG - [chan 8] Max packet in: 32768 bytes
+2026-11-16 15:13:16,575 - paramiko.transport - DEBUG - [chan 8] Max packet out: 32768 bytes
+2026-11-16 15:13:16,576 - paramiko.transport - DEBUG - Secsh channel 8 opened.
+2026-11-16 15:13:16,595 - paramiko.transport - DEBUG - [chan 8] Sesch channel 8 request ok
+2026-11-16 15:13:18,934 - paramiko.transport - DEBUG - [chan 8] EOF received (8)
+2026-11-16 15:13:18,934 - paramiko.transport - DEBUG - [chan 8] EOF sent (8)
+2026-11-16 15:13:18,935 - paramiko.transport - DEBUG - [chan 9] Max packet in: 32768 bytes
+2026-11-16 15:13:18,959 - paramiko.transport - DEBUG - [chan 9] Max packet out: 32768 bytes
+2026-11-16 15:13:18,959 - paramiko.transport - DEBUG - Secsh channel 9 opened.
+2026-11-16 15:13:18,977 - paramiko.transport - DEBUG - [chan 9] Sesch channel 9 request ok
+2026-11-16 15:13:21,497 - paramiko.transport - DEBUG - [chan 9] EOF received (9)
+2026-11-16 15:13:21,497 - paramiko.transport - DEBUG - [chan 9] EOF sent (9)
+2026-11-16 15:13:21,498 - paramiko.transport - DEBUG - [chan 10] Max packet in: 32768 bytes
+2026-11-16 15:13:21,570 - paramiko.transport - DEBUG - [chan 10] Max packet out: 32768 bytes
+2026-11-16 15:13:21,571 - paramiko.transport - DEBUG - Secsh channel 10 opened.
+2026-11-16 15:13:21,591 - paramiko.transport - DEBUG - [chan 10] Sesch channel 10 request ok
+2026-11-16 15:13:23,836 - paramiko.transport - DEBUG - [chan 10] EOF received (10)
+2026-11-16 15:13:23,837 - paramiko.transport - DEBUG - [chan 10] EOF sent (10)
+2026-11-16 15:13:23,840 - paramiko.transport - DEBUG - [chan 11] Max packet in: 32768 bytes
+2026-11-16 15:13:23,857 - paramiko.transport - DEBUG - [chan 11] Max packet out: 32768 bytes
+2026-11-16 15:13:23,858 - paramiko.transport - DEBUG - Secsh channel 11 opened.
+2026-11-16 15:13:23,872 - paramiko.transport - DEBUG - [chan 11] Sesch channel 11 request ok
+2026-11-16 15:13:26,310 - paramiko.transport - DEBUG - [chan 11] EOF received (11)
+2026-11-16 15:13:26,311 - paramiko.transport - DEBUG - [chan 11] EOF sent (11)
+2026-11-16 15:13:26,312 - paramiko.transport - DEBUG - [chan 12] Max packet in: 32768 bytes
+2026-11-16 15:13:26,386 - paramiko.transport - DEBUG - [chan 12] Max packet out: 32768 bytes
+2026-11-16 15:13:26,386 - paramiko.transport - DEBUG - Secsh channel 12 opened.
+2026-11-16 15:13:26,401 - paramiko.transport - DEBUG - [chan 12] Sesch channel 12 request ok
+2026-11-16 15:13:28,663 - paramiko.transport - DEBUG - [chan 12] EOF received (12)
+2026-11-16 15:13:28,664 - paramiko.transport - DEBUG - [chan 12] EOF sent (12)
+2026-11-16 15:13:28,665 - paramiko.transport - DEBUG - [chan 13] Max packet in: 32768 bytes
+2026-11-16 15:13:28,686 - paramiko.transport - DEBUG - [chan 13] Max packet out: 32768 bytes
+2026-11-16 15:13:28,687 - paramiko.transport - DEBUG - Secsh channel 13 opened.
+2026-11-16 15:13:28,704 - paramiko.transport - DEBUG - [chan 13] Sesch channel 13 request ok
+2026-11-16 15:13:31,011 - paramiko.transport - DEBUG - [chan 13] EOF received (13)
+2026-11-16 15:13:31,011 - paramiko.transport - DEBUG - [chan 13] EOF sent (13)
+2026-11-16 15:13:31,013 - paramiko.transport - DEBUG - [chan 14] Max packet in: 32768 bytes
+2026-11-16 15:13:31,091 - paramiko.transport - DEBUG - [chan 14] Max packet out: 32768 bytes
+2026-11-16 15:13:31,091 - paramiko.transport - DEBUG - Secsh channel 14 opened.
+2026-11-16 15:13:31,105 - paramiko.transport - DEBUG - [chan 14] Sesch channel 14 request ok
+2026-11-16 15:13:33,373 - paramiko.transport - DEBUG - [chan 14] EOF received (14)
+2026-11-16 15:13:33,374 - paramiko.transport - DEBUG - [chan 14] EOF sent (14)
+2026-11-16 15:13:33,380 - paramiko.transport - DEBUG - [chan 15] Max packet in: 32768 bytes
+2026-11-16 15:13:33,403 - paramiko.transport - DEBUG - [chan 15] Max packet out: 32768 bytes
+2026-11-16 15:13:33,403 - paramiko.transport - DEBUG - Secsh channel 15 opened.
+2026-11-16 15:13:33,423 - paramiko.transport - DEBUG - [chan 15] Sesch channel 15 request ok
+2026-11-16 15:13:33,423 - paramiko.transport - DEBUG - [chan 15] EOF sent (15)
+2026-11-16 15:13:33,519 - paramiko.transport - DEBUG - [chan 15] EOF received (15)
+2026-11-16 15:13:35,522 - paramiko.transport - DEBUG - [chan 16] Max packet in: 32768 bytes
+2026-11-16 15:13:35,542 - paramiko.transport - DEBUG - [chan 16] Max packet out: 32768 bytes
+2026-11-16 15:13:35,542 - paramiko.transport - DEBUG - Secsh channel 16 opened.
+2026-11-16 15:13:35,559 - paramiko.transport - DEBUG - [chan 16] Sesch channel 16 request ok
+2026-11-16 15:13:39,926 - paramiko.transport - DEBUG - [chan 16] EOF received (16)
+2026-11-16 15:13:39,927 - paramiko.transport - DEBUG - [chan 16] EOF sent (16)
+2026-11-16 15:13:39,928 - paramiko.transport - DEBUG - [chan 17] Max packet in: 32768 bytes
+2026-11-16 15:13:39,944 - paramiko.transport - DEBUG - [chan 17] Max packet out: 32768 bytes
+2026-11-16 15:13:39,944 - paramiko.transport - DEBUG - Secsh channel 17 opened.
+2026-11-16 15:13:39,957 - paramiko.transport - DEBUG - [chan 17] Sesch channel 17 request ok
+2026-11-16 15:13:44,227 - paramiko.transport - DEBUG - [chan 17] EOF received (17)
+2026-11-16 15:13:44,227 - paramiko.transport - DEBUG - [chan 17] EOF sent (17)
+2026-11-16 15:13:44,228 - paramiko.transport - DEBUG - [chan 18] Max packet in: 32768 bytes
+2026-11-16 15:13:44,304 - paramiko.transport - DEBUG - [chan 18] Max packet out: 32768 bytes
+2026-11-16 15:13:44,305 - paramiko.transport - DEBUG - Secsh channel 18 opened.
+2026-11-16 15:13:44,332 - paramiko.transport - DEBUG - [chan 18] Sesch channel 18 request ok
+2026-11-16 15:13:48,852 - paramiko.transport - DEBUG - [chan 18] EOF received (18)
+2026-11-16 15:13:48,852 - paramiko.transport - DEBUG - [chan 18] EOF sent (18)
+2026-11-16 15:13:48,854 - paramiko.transport - DEBUG - [chan 19] Max packet in: 32768 bytes
+2026-11-16 15:13:48,891 - paramiko.transport - DEBUG - [chan 19] Max packet out: 32768 bytes
+2026-11-16 15:13:48,891 - paramiko.transport - DEBUG - Secsh channel 19 opened.
+2026-11-16 15:13:48,914 - paramiko.transport - DEBUG - [chan 19] Sesch channel 19 request ok
+2026-11-16 15:13:53,650 - paramiko.transport - DEBUG - [chan 19] EOF received (19)
+2026-11-16 15:13:53,650 - paramiko.transport - DEBUG - [chan 19] EOF sent (19)
+2026-11-16 15:13:53,653 - paramiko.transport - DEBUG - [chan 20] Max packet in: 32768 bytes
+2026-11-16 15:13:53,740 - paramiko.transport - DEBUG - [chan 20] Max packet out: 32768 bytes
+2026-11-16 15:13:53,740 - paramiko.transport - DEBUG - Secsh channel 20 opened.
+2026-11-16 15:13:53,754 - paramiko.transport - DEBUG - [chan 20] Sesch channel 20 request ok
+2026-11-16 15:13:57,835 - paramiko.transport - DEBUG - [chan 20] EOF received (20)
+2026-11-16 15:13:57,836 - paramiko.transport - DEBUG - [chan 20] EOF sent (20)
+2026-11-16 15:13:57,837 - paramiko.transport - DEBUG - [chan 21] Max packet in: 32768 bytes
+2026-11-16 15:13:57,859 - paramiko.transport - DEBUG - [chan 21] Max packet out: 32768 bytes
+2026-11-16 15:13:57,860 - paramiko.transport - DEBUG - Secsh channel 21 opened.
+2026-11-16 15:13:57,882 - paramiko.transport - DEBUG - [chan 21] Sesch channel 21 request ok
+2026-11-16 15:14:02,178 - paramiko.transport - DEBUG - [chan 21] EOF received (21)
+2026-11-16 15:14:02,179 - paramiko.transport - DEBUG - [chan 21] EOF sent (21)
+2026-11-16 15:14:02,180 - paramiko.transport - DEBUG - [chan 22] Max packet in: 32768 bytes
+2026-11-16 15:14:02,250 - paramiko.transport - DEBUG - [chan 22] Max packet out: 32768 bytes
+2026-11-16 15:14:02,250 - paramiko.transport - DEBUG - Secsh channel 22 opened.
+2026-11-16 15:14:02,266 - paramiko.transport - DEBUG - [chan 22] Sesch channel 22 request ok
+2026-11-16 15:14:06,552 - paramiko.transport - DEBUG - [chan 22] EOF received (22)
+2026-11-16 15:14:06,553 - paramiko.transport - DEBUG - [chan 22] EOF sent (22)
+2026-11-16 15:14:06,555 - paramiko.transport - DEBUG - [chan 23] Max packet in: 32768 bytes
+2026-11-16 15:14:06,579 - paramiko.transport - DEBUG - [chan 23] Max packet out: 32768 bytes
+2026-11-16 15:14:06,579 - paramiko.transport - DEBUG - Secsh channel 23 opened.
+2026-11-16 15:14:06,608 - paramiko.transport - DEBUG - [chan 23] Sesch channel 23 request ok
+2026-11-16 15:14:11,057 - paramiko.transport - DEBUG - [chan 23] EOF received (23)
+2026-11-16 15:14:11,058 - paramiko.transport - DEBUG - [chan 23] EOF sent (23)
+2026-11-16 15:14:11,060 - paramiko.transport - DEBUG - [chan 24] Max packet in: 32768 bytes
+2026-11-16 15:14:11,141 - paramiko.transport - DEBUG - [chan 24] Max packet out: 32768 bytes
+2026-11-16 15:14:11,142 - paramiko.transport - DEBUG - Secsh channel 24 opened.
+2026-11-16 15:14:11,158 - paramiko.transport - DEBUG - [chan 24] Sesch channel 24 request ok
+2026-11-16 15:14:15,553 - paramiko.transport - DEBUG - [chan 24] EOF received (24)
+2026-11-16 15:14:15,553 - paramiko.transport - DEBUG - [chan 24] EOF sent (24)
+2026-11-16 15:14:15,554 - paramiko.transport - DEBUG - [chan 25] Max packet in: 32768 bytes
+2026-11-16 15:14:15,577 - paramiko.transport - DEBUG - [chan 25] Max packet out: 32768 bytes
+2026-11-16 15:14:15,577 - paramiko.transport - DEBUG - Secsh channel 25 opened.
+2026-11-16 15:14:15,592 - paramiko.transport - DEBUG - [chan 25] Sesch channel 25 request ok
+2026-11-16 15:14:19,864 - paramiko.transport - DEBUG - [chan 25] EOF received (25)
+2026-11-16 15:14:19,864 - paramiko.transport - DEBUG - [chan 25] EOF sent (25)
+2026-11-16 15:14:19,867 - paramiko.transport - DEBUG - [chan 26] Max packet in: 32768 bytes
+2026-11-16 15:14:19,941 - paramiko.transport - DEBUG - [chan 26] Max packet out: 32768 bytes
+2026-11-16 15:14:19,942 - paramiko.transport - DEBUG - Secsh channel 26 opened.
+2026-11-16 15:14:19,967 - paramiko.transport - DEBUG - [chan 26] Sesch channel 26 request ok
+2026-11-16 15:14:24,785 - paramiko.transport - DEBUG - [chan 26] EOF received (26)
+2026-11-16 15:14:24,786 - paramiko.transport - DEBUG - [chan 26] EOF sent (26)
+2026-11-16 15:14:24,787 - paramiko.transport - DEBUG - [chan 27] Max packet in: 32768 bytes
+2026-11-16 15:14:24,810 - paramiko.transport - DEBUG - [chan 27] Max packet out: 32768 bytes
+2026-11-16 15:14:24,810 - paramiko.transport - DEBUG - Secsh channel 27 opened.
+2026-11-16 15:14:24,828 - paramiko.transport - DEBUG - [chan 27] Sesch channel 27 request ok
+2026-11-16 15:14:29,302 - paramiko.transport - DEBUG - [chan 27] EOF received (27)
+2026-11-16 15:14:29,302 - paramiko.transport - DEBUG - [chan 27] EOF sent (27)
+2026-11-16 15:14:29,304 - paramiko.transport - DEBUG - [chan 28] Max packet in: 32768 bytes
+2026-11-16 15:14:29,374 - paramiko.transport - DEBUG - [chan 28] Max packet out: 32768 bytes
+2026-11-16 15:14:29,374 - paramiko.transport - DEBUG - Secsh channel 28 opened.
+2026-11-16 15:14:29,390 - paramiko.transport - DEBUG - [chan 28] Sesch channel 28 request ok
+2026-11-16 15:14:33,789 - paramiko.transport - DEBUG - [chan 28] EOF received (28)
+2026-11-16 15:14:33,789 - paramiko.transport - DEBUG - [chan 28] EOF sent (28)
+2026-11-16 15:14:33,791 - paramiko.transport - DEBUG - [chan 29] Max packet in: 32768 bytes
+2026-11-16 15:14:33,821 - paramiko.transport - DEBUG - [chan 29] Max packet out: 32768 bytes
+2026-11-16 15:14:33,821 - paramiko.transport - DEBUG - Secsh channel 29 opened.
+2026-11-16 15:14:33,835 - paramiko.transport - DEBUG - [chan 29] Sesch channel 29 request ok
+2026-11-16 15:14:38,093 - paramiko.transport - DEBUG - [chan 29] EOF received (29)
+2026-11-16 15:14:38,095 - paramiko.transport - DEBUG - [chan 29] EOF sent (29)
+2026-11-16 15:14:38,096 - paramiko.transport - DEBUG - [chan 30] Max packet in: 32768 bytes
+2026-11-16 15:14:38,166 - paramiko.transport - DEBUG - [chan 30] Max packet out: 32768 bytes
+2026-11-16 15:14:38,166 - paramiko.transport - DEBUG - Secsh channel 30 opened.
+2026-11-16 15:14:38,180 - paramiko.transport - DEBUG - [chan 30] Sesch channel 30 request ok
+2026-11-16 15:14:42,801 - paramiko.transport - DEBUG - [chan 30] EOF received (30)
+2026-11-16 15:14:42,801 - paramiko.transport - DEBUG - [chan 30] EOF sent (30)
+2026-11-16 15:14:42,802 - paramiko.transport - DEBUG - [chan 31] Max packet in: 32768 bytes
+2026-11-16 15:14:42,835 - paramiko.transport - DEBUG - [chan 31] Max packet out: 32768 bytes
+2026-11-16 15:14:42,835 - paramiko.transport - DEBUG - Secsh channel 31 opened.
+2026-11-16 15:14:42,850 - paramiko.transport - DEBUG - [chan 31] Sesch channel 31 request ok
+2026-11-16 15:14:42,850 - paramiko.transport - DEBUG - [chan 31] EOF sent (31)
+2026-11-16 15:14:42,989 - paramiko.transport - DEBUG - [chan 31] EOF received (31)
+2026-11-16 15:14:42,990 - paramiko.transport - DEBUG - [chan 32] Max packet in: 32768 bytes
+2026-11-16 15:14:43,005 - paramiko.transport - DEBUG - [chan 32] Max packet out: 32768 bytes
+2026-11-16 15:14:43,005 - paramiko.transport - DEBUG - Secsh channel 32 opened.
+2026-11-16 15:14:43,031 - paramiko.transport - DEBUG - [chan 32] Sesch channel 32 request ok
+2026-11-16 15:14:43,032 - paramiko.transport - DEBUG - [chan 32] EOF sent (32)
+2026-11-16 15:14:43,126 - paramiko.transport - DEBUG - [chan 32] EOF received (32)
+2026-11-16 15:14:45,130 - paramiko.transport - DEBUG - [chan 33] Max packet in: 32768 bytes
+2026-11-16 15:14:45,147 - paramiko.transport - DEBUG - [chan 33] Max packet out: 32768 bytes
+2026-11-16 15:14:45,147 - paramiko.transport - DEBUG - Secsh channel 33 opened.
+2026-11-16 15:14:45,161 - paramiko.transport - DEBUG - [chan 33] Sesch channel 33 request ok
+2026-11-16 15:14:51,197 - paramiko.transport - DEBUG - [chan 33] EOF received (33)
+2026-11-16 15:14:51,197 - paramiko.transport - DEBUG - [chan 33] EOF sent (33)
+2026-11-16 15:14:51,199 - paramiko.transport - DEBUG - [chan 34] Max packet in: 32768 bytes
+2026-11-16 15:14:51,264 - paramiko.transport - DEBUG - [chan 34] Max packet out: 32768 bytes
+2026-11-16 15:14:51,265 - paramiko.transport - DEBUG - Secsh channel 34 opened.
+2026-11-16 15:14:51,281 - paramiko.transport - DEBUG - [chan 34] Sesch channel 34 request ok
+2026-11-16 15:14:57,546 - paramiko.transport - DEBUG - [chan 34] EOF received (34)
+2026-11-16 15:14:57,547 - paramiko.transport - DEBUG - [chan 34] EOF sent (34)
+2026-11-16 15:14:57,550 - paramiko.transport - DEBUG - [chan 35] Max packet in: 32768 bytes
+2026-11-16 15:14:57,566 - paramiko.transport - DEBUG - [chan 35] Max packet out: 32768 bytes
+2026-11-16 15:14:57,567 - paramiko.transport - DEBUG - Secsh channel 35 opened.
+2026-11-16 15:14:57,583 - paramiko.transport - DEBUG - [chan 35] Sesch channel 35 request ok
+2026-11-16 15:15:04,100 - paramiko.transport - DEBUG - [chan 35] EOF received (35)
+2026-11-16 15:15:04,100 - paramiko.transport - DEBUG - [chan 35] EOF sent (35)
+2026-11-16 15:15:04,102 - paramiko.transport - DEBUG - [chan 36] Max packet in: 32768 bytes
+2026-11-16 15:15:04,170 - paramiko.transport - DEBUG - [chan 36] Max packet out: 32768 bytes
+2026-11-16 15:15:04,171 - paramiko.transport - DEBUG - Secsh channel 36 opened.
+2026-11-16 15:15:04,187 - paramiko.transport - DEBUG - [chan 36] Sesch channel 36 request ok
+2026-11-16 15:15:10,244 - paramiko.transport - DEBUG - [chan 36] EOF received (36)
+2026-11-16 15:15:10,244 - paramiko.transport - DEBUG - [chan 36] EOF sent (36)
+2026-11-16 15:15:10,248 - paramiko.transport - DEBUG - [chan 37] Max packet in: 32768 bytes
+2026-11-16 15:15:10,275 - paramiko.transport - DEBUG - [chan 37] Max packet out: 32768 bytes
+2026-11-16 15:15:10,275 - paramiko.transport - DEBUG - Secsh channel 37 opened.
+2026-11-16 15:15:10,294 - paramiko.transport - DEBUG - [chan 37] Sesch channel 37 request ok
+2026-11-16 15:15:16,592 - paramiko.transport - DEBUG - [chan 37] EOF received (37)
+2026-11-16 15:15:16,593 - paramiko.transport - DEBUG - [chan 37] EOF sent (37)
+2026-11-16 15:15:16,595 - paramiko.transport - DEBUG - [chan 38] Max packet in: 32768 bytes
+2026-11-16 15:15:16,670 - paramiko.transport - DEBUG - [chan 38] Max packet out: 32768 bytes
+2026-11-16 15:15:16,671 - paramiko.transport - DEBUG - Secsh channel 38 opened.
+2026-11-16 15:15:16,685 - paramiko.transport - DEBUG - [chan 38] Sesch channel 38 request ok
+2026-11-16 15:15:22,854 - paramiko.transport - DEBUG - [chan 38] EOF received (38)
+2026-11-16 15:15:22,855 - paramiko.transport - DEBUG - [chan 38] EOF sent (38)
+2026-11-16 15:15:22,857 - paramiko.transport - DEBUG - [chan 39] Max packet in: 32768 bytes
+2026-11-16 15:15:22,877 - paramiko.transport - DEBUG - [chan 39] Max packet out: 32768 bytes
+2026-11-16 15:15:22,878 - paramiko.transport - DEBUG - Secsh channel 39 opened.
+2026-11-16 15:15:22,915 - paramiko.transport - DEBUG - [chan 39] Sesch channel 39 request ok
+2026-11-16 15:15:29,086 - paramiko.transport - DEBUG - [chan 39] EOF received (39)
+2026-11-16 15:15:29,086 - paramiko.transport - DEBUG - [chan 39] EOF sent (39)
+2026-11-16 15:15:29,087 - paramiko.transport - DEBUG - [chan 40] Max packet in: 32768 bytes
+2026-11-16 15:15:29,166 - paramiko.transport - DEBUG - [chan 40] Max packet out: 32768 bytes
+2026-11-16 15:15:29,166 - paramiko.transport - DEBUG - Secsh channel 40 opened.
+2026-11-16 15:15:29,188 - paramiko.transport - DEBUG - [chan 40] Sesch channel 40 request ok
+2026-11-16 15:15:35,444 - paramiko.transport - DEBUG - [chan 40] EOF received (40)
+2026-11-16 15:15:35,444 - paramiko.transport - DEBUG - [chan 40] EOF sent (40)
+2026-11-16 15:15:35,447 - paramiko.transport - DEBUG - [chan 41] Max packet in: 32768 bytes
+2026-11-16 15:15:35,465 - paramiko.transport - DEBUG - [chan 41] Max packet out: 32768 bytes
+2026-11-16 15:15:35,466 - paramiko.transport - DEBUG - Secsh channel 41 opened.
+2026-11-16 15:15:35,483 - paramiko.transport - DEBUG - [chan 41] Sesch channel 41 request ok
+2026-11-16 15:15:41,786 - paramiko.transport - DEBUG - [chan 41] EOF received (41)
+2026-11-16 15:15:41,786 - paramiko.transport - DEBUG - [chan 41] EOF sent (41)
+2026-11-16 15:15:41,788 - paramiko.transport - DEBUG - [chan 42] Max packet in: 32768 bytes
+2026-11-16 15:15:41,873 - paramiko.transport - DEBUG - [chan 42] Max packet out: 32768 bytes
+2026-11-16 15:15:41,873 - paramiko.transport - DEBUG - Secsh channel 42 opened.
+2026-11-16 15:15:41,894 - paramiko.transport - DEBUG - [chan 42] Sesch channel 42 request ok
+2026-11-16 15:15:48,542 - paramiko.transport - DEBUG - [chan 42] EOF received (42)
+2026-11-16 15:15:48,543 - paramiko.transport - DEBUG - [chan 42] EOF sent (42)
+2026-11-16 15:15:48,545 - paramiko.transport - DEBUG - [chan 43] Max packet in: 32768 bytes
+2026-11-16 15:15:48,564 - paramiko.transport - DEBUG - [chan 43] Max packet out: 32768 bytes
+2026-11-16 15:15:48,565 - paramiko.transport - DEBUG - Secsh channel 43 opened.
+2026-11-16 15:15:48,586 - paramiko.transport - DEBUG - [chan 43] Sesch channel 43 request ok
+2026-11-16 15:15:54,658 - paramiko.transport - DEBUG - [chan 43] EOF received (43)
+2026-11-16 15:15:54,658 - paramiko.transport - DEBUG - [chan 43] EOF sent (43)
+2026-11-16 15:15:54,660 - paramiko.transport - DEBUG - [chan 44] Max packet in: 32768 bytes
+2026-11-16 15:15:54,730 - paramiko.transport - DEBUG - [chan 44] Max packet out: 32768 bytes
+2026-11-16 15:15:54,731 - paramiko.transport - DEBUG - Secsh channel 44 opened.
+2026-11-16 15:15:54,746 - paramiko.transport - DEBUG - [chan 44] Sesch channel 44 request ok
+2026-11-16 15:16:01,034 - paramiko.transport - DEBUG - [chan 44] EOF received (44)
+2026-11-16 15:16:01,035 - paramiko.transport - DEBUG - [chan 44] EOF sent (44)
+2026-11-16 15:16:01,038 - paramiko.transport - DEBUG - [chan 45] Max packet in: 32768 bytes
+2026-11-16 15:16:01,064 - paramiko.transport - DEBUG - [chan 45] Max packet out: 32768 bytes
+2026-11-16 15:16:01,065 - paramiko.transport - DEBUG - Secsh channel 45 opened.
+2026-11-16 15:16:01,094 - paramiko.transport - DEBUG - [chan 45] Sesch channel 45 request ok
+2026-11-16 15:16:07,605 - paramiko.transport - DEBUG - [chan 45] EOF received (45)
+2026-11-16 15:16:07,606 - paramiko.transport - DEBUG - [chan 45] EOF sent (45)
+2026-11-16 15:16:07,607 - paramiko.transport - DEBUG - [chan 46] Max packet in: 32768 bytes
+2026-11-16 15:16:07,668 - paramiko.transport - DEBUG - [chan 46] Max packet out: 32768 bytes
+2026-11-16 15:16:07,668 - paramiko.transport - DEBUG - Secsh channel 46 opened.
+2026-11-16 15:16:07,682 - paramiko.transport - DEBUG - [chan 46] Sesch channel 46 request ok
+2026-11-16 15:16:13,798 - paramiko.transport - DEBUG - [chan 46] EOF received (46)
+2026-11-16 15:16:13,799 - paramiko.transport - DEBUG - [chan 46] EOF sent (46)
+2026-11-16 15:16:13,802 - paramiko.transport - DEBUG - [chan 47] Max packet in: 32768 bytes
+2026-11-16 15:16:13,819 - paramiko.transport - DEBUG - [chan 47] Max packet out: 32768 bytes
+2026-11-16 15:16:13,820 - paramiko.transport - DEBUG - Secsh channel 47 opened.
+2026-11-16 15:16:13,834 - paramiko.transport - DEBUG - [chan 47] Sesch channel 47 request ok
+2026-11-16 15:16:20,080 - paramiko.transport - DEBUG - [chan 47] EOF received (47)
+2026-11-16 15:16:20,081 - paramiko.transport - DEBUG - [chan 47] EOF sent (47)
+2026-11-16 15:16:20,083 - paramiko.transport - DEBUG - [chan 48] Max packet in: 32768 bytes
+2026-11-16 15:16:20,152 - paramiko.transport - DEBUG - [chan 48] Max packet out: 32768 bytes
+2026-11-16 15:16:20,152 - paramiko.transport - DEBUG - Secsh channel 48 opened.
+2026-11-16 15:16:20,165 - paramiko.transport - DEBUG - [chan 48] Sesch channel 48 request ok
+2026-11-16 15:16:20,166 - paramiko.transport - DEBUG - [chan 48] EOF sent (48)
+2026-11-16 15:16:20,368 - paramiko.transport - DEBUG - [chan 48] EOF received (48)
+2026-11-16 15:16:20,372 - paramiko.transport - DEBUG - [chan 49] Max packet in: 32768 bytes
+2026-11-16 15:16:20,386 - paramiko.transport - DEBUG - [chan 49] Max packet out: 32768 bytes
+2026-11-16 15:16:20,387 - paramiko.transport - DEBUG - Secsh channel 49 opened.
+2026-11-16 15:16:20,454 - paramiko.transport - DEBUG - [chan 49] Sesch channel 49 request ok
+2026-11-16 15:16:20,454 - paramiko.transport - DEBUG - [chan 49] EOF sent (49)
+2026-11-16 15:16:20,570 - paramiko.transport - DEBUG - [chan 49] EOF received (49)
+2026-11-16 15:16:22,573 - paramiko.transport - DEBUG - [chan 50] Max packet in: 32768 bytes
+2026-11-16 15:16:22,588 - paramiko.transport - DEBUG - [chan 50] Max packet out: 32768 bytes
+2026-11-16 15:16:22,588 - paramiko.transport - DEBUG - Secsh channel 50 opened.
+2026-11-16 15:16:22,617 - paramiko.transport - DEBUG - [chan 50] Sesch channel 50 request ok
+2026-11-16 15:16:32,778 - paramiko.transport - DEBUG - [chan 50] EOF received (50)
+2026-11-16 15:16:32,779 - paramiko.transport - DEBUG - [chan 50] EOF sent (50)
+2026-11-16 15:16:32,781 - paramiko.transport - DEBUG - [chan 51] Max packet in: 32768 bytes
+2026-11-16 15:16:32,853 - paramiko.transport - DEBUG - [chan 51] Max packet out: 32768 bytes
+2026-11-16 15:16:32,853 - paramiko.transport - DEBUG - Secsh channel 51 opened.
+2026-11-16 15:16:32,866 - paramiko.transport - DEBUG - [chan 51] Sesch channel 51 request ok
+2026-11-16 15:16:42,902 - paramiko.transport - DEBUG - [chan 51] EOF received (51)
+2026-11-16 15:16:42,902 - paramiko.transport - DEBUG - [chan 51] EOF sent (51)
+2026-11-16 15:16:42,904 - paramiko.transport - DEBUG - [chan 52] Max packet in: 32768 bytes
+2026-11-16 15:16:42,923 - paramiko.transport - DEBUG - [chan 52] Max packet out: 32768 bytes
+2026-11-16 15:16:42,923 - paramiko.transport - DEBUG - Secsh channel 52 opened.
+2026-11-16 15:16:42,947 - paramiko.transport - DEBUG - [chan 52] Sesch channel 52 request ok
+2026-11-16 15:16:53,243 - paramiko.transport - DEBUG - [chan 52] EOF received (52)
+2026-11-16 15:16:53,243 - paramiko.transport - DEBUG - [chan 52] EOF sent (52)
+2026-11-16 15:16:53,244 - paramiko.transport - DEBUG - [chan 53] Max packet in: 32768 bytes
+2026-11-16 15:16:53,314 - paramiko.transport - DEBUG - [chan 53] Max packet out: 32768 bytes
+2026-11-16 15:16:53,315 - paramiko.transport - DEBUG - Secsh channel 53 opened.
+2026-11-16 15:16:53,332 - paramiko.transport - DEBUG - [chan 53] Sesch channel 53 request ok
+2026-11-16 15:17:03,497 - paramiko.transport - DEBUG - [chan 53] EOF received (53)
+2026-11-16 15:17:03,498 - paramiko.transport - DEBUG - [chan 53] EOF sent (53)
+2026-11-16 15:17:03,499 - paramiko.transport - DEBUG - [chan 54] Max packet in: 32768 bytes
+2026-11-16 15:17:03,520 - paramiko.transport - DEBUG - [chan 54] Max packet out: 32768 bytes
+2026-11-16 15:17:03,521 - paramiko.transport - DEBUG - Secsh channel 54 opened.
+2026-11-16 15:17:03,562 - paramiko.transport - DEBUG - [chan 54] Sesch channel 54 request ok
+2026-11-16 15:17:13,532 - paramiko.transport - DEBUG - [chan 54] EOF received (54)
+2026-11-16 15:17:13,533 - paramiko.transport - DEBUG - [chan 54] EOF sent (54)
+2026-11-16 15:17:13,534 - paramiko.transport - DEBUG - [chan 55] Max packet in: 32768 bytes
+2026-11-16 15:17:13,614 - paramiko.transport - DEBUG - [chan 55] Max packet out: 32768 bytes
+2026-11-16 15:17:13,615 - paramiko.transport - DEBUG - Secsh channel 55 opened.
+2026-11-16 15:17:13,634 - paramiko.transport - DEBUG - [chan 55] Sesch channel 55 request ok
+2026-11-16 15:17:23,772 - paramiko.transport - DEBUG - [chan 55] EOF received (55)
+2026-11-16 15:17:23,773 - paramiko.transport - DEBUG - [chan 55] EOF sent (55)
+2026-11-16 15:17:23,775 - paramiko.transport - DEBUG - [chan 56] Max packet in: 32768 bytes
+2026-11-16 15:17:23,792 - paramiko.transport - DEBUG - [chan 56] Max packet out: 32768 bytes
+2026-11-16 15:17:23,793 - paramiko.transport - DEBUG - Secsh channel 56 opened.
+2026-11-16 15:17:23,813 - paramiko.transport - DEBUG - [chan 56] Sesch channel 56 request ok
+2026-11-16 15:17:33,807 - paramiko.transport - DEBUG - [chan 56] EOF received (56)
+2026-11-16 15:17:33,807 - paramiko.transport - DEBUG - [chan 56] EOF sent (56)
+2026-11-16 15:17:33,808 - paramiko.transport - DEBUG - [chan 57] Max packet in: 32768 bytes
+2026-11-16 15:17:33,885 - paramiko.transport - DEBUG - [chan 57] Max packet out: 32768 bytes
+2026-11-16 15:17:33,885 - paramiko.transport - DEBUG - Secsh channel 57 opened.
+2026-11-16 15:17:33,908 - paramiko.transport - DEBUG - [chan 57] Sesch channel 57 request ok
+2026-11-16 15:17:44,048 - paramiko.transport - DEBUG - [chan 57] EOF received (57)
+2026-11-16 15:17:44,050 - paramiko.transport - DEBUG - [chan 57] EOF sent (57)
+2026-11-16 15:17:44,051 - paramiko.transport - DEBUG - [chan 58] Max packet in: 32768 bytes
+2026-11-16 15:17:44,070 - paramiko.transport - DEBUG - [chan 58] Max packet out: 32768 bytes
+2026-11-16 15:17:44,070 - paramiko.transport - DEBUG - Secsh channel 58 opened.
+2026-11-16 15:17:44,083 - paramiko.transport - DEBUG - [chan 58] Sesch channel 58 request ok
+2026-11-16 15:17:54,185 - paramiko.transport - DEBUG - [chan 58] EOF received (58)
+2026-11-16 15:17:54,186 - paramiko.transport - DEBUG - [chan 58] EOF sent (58)
+2026-11-16 15:17:54,187 - paramiko.transport - DEBUG - [chan 59] Max packet in: 32768 bytes
+2026-11-16 15:17:54,262 - paramiko.transport - DEBUG - [chan 59] Max packet out: 32768 bytes
+2026-11-16 15:17:54,263 - paramiko.transport - DEBUG - Secsh channel 59 opened.
+2026-11-16 15:17:54,279 - paramiko.transport - DEBUG - [chan 59] Sesch channel 59 request ok
+2026-11-16 15:18:04,324 - paramiko.transport - DEBUG - [chan 59] EOF received (59)
+2026-11-16 15:18:04,325 - paramiko.transport - DEBUG - [chan 59] EOF sent (59)
+2026-11-16 15:18:04,327 - paramiko.transport - DEBUG - [chan 60] Max packet in: 32768 bytes
+2026-11-16 15:18:04,348 - paramiko.transport - DEBUG - [chan 60] Max packet out: 32768 bytes
+2026-11-16 15:18:04,348 - paramiko.transport - DEBUG - Secsh channel 60 opened.
+2026-11-16 15:18:04,367 - paramiko.transport - DEBUG - [chan 60] Sesch channel 60 request ok
+2026-11-16 15:18:14,469 - paramiko.transport - DEBUG - [chan 60] EOF received (60)
+2026-11-16 15:18:14,470 - paramiko.transport - DEBUG - [chan 60] EOF sent (60)
+2026-11-16 15:18:14,474 - paramiko.transport - DEBUG - [chan 61] Max packet in: 32768 bytes
+2026-11-16 15:18:14,537 - paramiko.transport - DEBUG - [chan 61] Max packet out: 32768 bytes
+2026-11-16 15:18:14,538 - paramiko.transport - DEBUG - Secsh channel 61 opened.
+2026-11-16 15:18:14,553 - paramiko.transport - DEBUG - [chan 61] Sesch channel 61 request ok
+2026-11-16 15:18:24,700 - paramiko.transport - DEBUG - [chan 61] EOF received (61)
+2026-11-16 15:18:24,700 - paramiko.transport - DEBUG - [chan 61] EOF sent (61)
+2026-11-16 15:18:24,702 - paramiko.transport - DEBUG - [chan 62] Max packet in: 32768 bytes
+2026-11-16 15:18:24,723 - paramiko.transport - DEBUG - [chan 62] Max packet out: 32768 bytes
+2026-11-16 15:18:24,723 - paramiko.transport - DEBUG - Secsh channel 62 opened.
+2026-11-16 15:18:24,736 - paramiko.transport - DEBUG - [chan 62] Sesch channel 62 request ok
+2026-11-16 15:18:35,043 - paramiko.transport - DEBUG - [chan 62] EOF received (62)
+2026-11-16 15:18:35,043 - paramiko.transport - DEBUG - [chan 62] EOF sent (62)
+2026-11-16 15:18:35,045 - paramiko.transport - DEBUG - [chan 63] Max packet in: 32768 bytes
+2026-11-16 15:18:35,120 - paramiko.transport - DEBUG - [chan 63] Max packet out: 32768 bytes
+2026-11-16 15:18:35,121 - paramiko.transport - DEBUG - Secsh channel 63 opened.
+2026-11-16 15:18:35,138 - paramiko.transport - DEBUG - [chan 63] Sesch channel 63 request ok
+2026-11-16 15:18:45,283 - paramiko.transport - DEBUG - [chan 63] EOF received (63)
+2026-11-16 15:18:45,283 - paramiko.transport - DEBUG - [chan 63] EOF sent (63)
+2026-11-16 15:18:45,285 - paramiko.transport - DEBUG - [chan 64] Max packet in: 32768 bytes
+2026-11-16 15:18:45,316 - paramiko.transport - DEBUG - [chan 64] Max packet out: 32768 bytes
+2026-11-16 15:18:45,316 - paramiko.transport - DEBUG - Secsh channel 64 opened.
+2026-11-16 15:18:45,332 - paramiko.transport - DEBUG - [chan 64] Sesch channel 64 request ok
+2026-11-16 15:18:55,333 - paramiko.transport - DEBUG - [chan 64] EOF received (64)
+2026-11-16 15:18:55,333 - paramiko.transport - DEBUG - [chan 64] EOF sent (64)
+2026-11-16 15:18:55,335 - paramiko.transport - DEBUG - [chan 65] Max packet in: 32768 bytes
+2026-11-16 15:18:55,402 - paramiko.transport - DEBUG - [chan 65] Max packet out: 32768 bytes
+2026-11-16 15:18:55,402 - paramiko.transport - DEBUG - Secsh channel 65 opened.
+2026-11-16 15:18:55,433 - paramiko.transport - DEBUG - [chan 65] Sesch channel 65 request ok
+2026-11-16 15:18:55,434 - paramiko.transport - DEBUG - [chan 65] EOF sent (65)
+2026-11-16 15:18:55,727 - paramiko.transport - DEBUG - [chan 65] EOF received (65)
+2026-11-16 15:18:55,733 - paramiko.transport - DEBUG - EOF in transport thread
+2026-11-16 15:18:55,758 - matplotlib.pyplot - DEBUG - Loaded backend module://matplotlib_inline.backend_inline version unknown.
+2026-11-16 15:18:55,766 - matplotlib.pyplot - DEBUG - Loaded backend module://matplotlib_inline.backend_inline version unknown.
+2026-11-16 15:18:55,772 - matplotlib.font_manager - DEBUG - findfont: Matching sans\-serif:style=normal:variant=normal:weight=normal:stretch=normal:size=10.0.
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 0.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymReg.ttf', name='STIXSizeThreeSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUni.ttf', name='STIXNonUnicode', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneralItalic.ttf', name='STIXGeneral', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmsy10.ttf', name='cmsy10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmr10.ttf', name='cmr10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneralBolIta.ttf', name='STIXGeneral', style='italic', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,774 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneral.ttf', name='STIXGeneral', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymReg.ttf', name='STIXSizeFourSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmex10.ttf', name='cmex10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneralBol.ttf', name='STIXGeneral', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizOneSymReg.ttf', name='STIXSizeOneSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymBol.ttf', name='STIXSizeTwoSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmtt10.ttf', name='cmtt10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-BoldItalic.ttf', name='DejaVu Serif', style='italic', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansDisplay.ttf', name='DejaVu Sans Display', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Oblique.ttf', name='DejaVu Sans', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 1.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Italic.ttf', name='DejaVu Serif', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymBol.ttf', name='STIXSizeFourSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-BoldOblique.ttf', name='DejaVu Sans', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 1.335
+2026-11-16 15:18:55,775 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Bold.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 0.33499999999999996
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmss10.ttf', name='cmss10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizFiveSymReg.ttf', name='STIXSizeFiveSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Bold.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-BoldOblique.ttf', name='DejaVu Sans Mono', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmmi10.ttf', name='cmmi10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-Oblique.ttf', name='DejaVu Sans Mono', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymReg.ttf', name='STIXSizeTwoSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizOneSymBol.ttf', name='STIXSizeOneSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-Bold.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUniBol.ttf', name='STIXNonUnicode', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,776 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerifDisplay.ttf', name='DejaVu Serif Display', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmb10.ttf', name='cmb10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymBol.ttf', name='STIXSizeThreeSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUniIta.ttf', name='STIXNonUnicode', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUniBolIta.ttf', name='STIXNonUnicode', style='italic', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/msam10.ttf', name='msam10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraIt.ttf', name='Bitstream Vera Sans', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 1.9590909090909092
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/msbm10.ttf', name='msbm10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/rsfs10.ttf', name='rsfs10', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/eufm10.ttf', name='eufm10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMoBI.ttf', name='Bitstream Vera Sans Mono', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraSeBd.ttf', name='Bitstream Vera Serif', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,777 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmr10.ttf', name='cmr10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMoBd.ttf', name='Bitstream Vera Sans Mono', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraBd.ttf', name='Bitstream Vera Sans', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 1.2440909090909091
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMoIt.ttf', name='Bitstream Vera Sans Mono', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMono.ttf', name='Bitstream Vera Sans Mono', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmex10.ttf', name='cmex10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 0.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraSe.ttf', name='Bitstream Vera Serif', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/Vera.ttf', name='Bitstream Vera Sans', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 0.9590909090909092
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmmi10.ttf', name='cmmi10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraBI.ttf', name='Bitstream Vera Sans', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 2.244090909090909
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/wasy10.ttf', name='wasy10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/esint10.ttf', name='esint10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 0.33499999999999996
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,778 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,779 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmsy10.ttf', name='cmsy10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,779 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/stmary10.ttf', name='stmary10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,779 - matplotlib.font_manager - DEBUG - findfont: Matching sans\-serif:style=normal:variant=normal:weight=normal:stretch=normal:size=10.0 to DejaVu Sans ('/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf') with score of 0.050000.
+2026-11-16 15:18:55,886 - matplotlib.font_manager - DEBUG - findfont: Matching sans\-serif:style=normal:variant=normal:weight=normal:stretch=normal:size=12.0.
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 0.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymReg.ttf', name='STIXSizeThreeSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUni.ttf', name='STIXNonUnicode', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneralItalic.ttf', name='STIXGeneral', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmsy10.ttf', name='cmsy10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmr10.ttf', name='cmr10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneralBolIta.ttf', name='STIXGeneral', style='italic', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneral.ttf', name='STIXGeneral', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymReg.ttf', name='STIXSizeFourSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,887 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmex10.ttf', name='cmex10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneralBol.ttf', name='STIXGeneral', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizOneSymReg.ttf', name='STIXSizeOneSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymBol.ttf', name='STIXSizeTwoSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmtt10.ttf', name='cmtt10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-BoldItalic.ttf', name='DejaVu Serif', style='italic', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansDisplay.ttf', name='DejaVu Sans Display', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Oblique.ttf', name='DejaVu Sans', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 1.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Italic.ttf', name='DejaVu Serif', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymBol.ttf', name='STIXSizeFourSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-BoldOblique.ttf', name='DejaVu Sans', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 1.335
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Bold.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 0.33499999999999996
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmss10.ttf', name='cmss10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizFiveSymReg.ttf', name='STIXSizeFiveSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,888 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Bold.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-BoldOblique.ttf', name='DejaVu Sans Mono', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmmi10.ttf', name='cmmi10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-Oblique.ttf', name='DejaVu Sans Mono', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymReg.ttf', name='STIXSizeTwoSym', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizOneSymBol.ttf', name='STIXSizeOneSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansMono-Bold.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUniBol.ttf', name='STIXNonUnicode', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSerifDisplay.ttf', name='DejaVu Serif Display', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/cmb10.ttf', name='cmb10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymBol.ttf', name='STIXSizeThreeSym', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUniIta.ttf', name='STIXNonUnicode', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,889 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/STIXNonUniBolIta.ttf', name='STIXNonUnicode', style='italic', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/msam10.ttf', name='msam10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraIt.ttf', name='Bitstream Vera Sans', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 1.9590909090909092
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/msbm10.ttf', name='msbm10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/rsfs10.ttf', name='rsfs10', style='italic', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/eufm10.ttf', name='eufm10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMoBI.ttf', name='Bitstream Vera Sans Mono', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 11.335
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraSeBd.ttf', name='Bitstream Vera Serif', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmr10.ttf', name='cmr10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMoBd.ttf', name='Bitstream Vera Sans Mono', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,890 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraBd.ttf', name='Bitstream Vera Sans', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 1.2440909090909091
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMoIt.ttf', name='Bitstream Vera Sans Mono', style='oblique', variant='normal', weight=400, stretch='normal', size='scalable')) = 11.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraMono.ttf', name='Bitstream Vera Sans Mono', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmex10.ttf', name='cmex10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 0.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraSe.ttf', name='Bitstream Vera Serif', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf', name='DejaVu Serif', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/Vera.ttf', name='Bitstream Vera Sans', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 0.9590909090909092
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmmi10.ttf', name='cmmi10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/ttf-bitstream-vera/VeraBI.ttf', name='Bitstream Vera Sans', style='oblique', variant='normal', weight=700, stretch='normal', size='scalable')) = 2.244090909090909
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/wasy10.ttf', name='wasy10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/esint10.ttf', name='esint10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', name='DejaVu Sans', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 0.33499999999999996
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=700, stretch='normal', size='scalable')) = 10.335
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', name='DejaVu Sans Mono', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,891 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/cmsy10.ttf', name='cmsy10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,892 - matplotlib.font_manager - DEBUG - findfont: score(FontEntry(fname='/usr/share/fonts/truetype/lyx/stmary10.ttf', name='stmary10', style='normal', variant='normal', weight=400, stretch='normal', size='scalable')) = 10.05
+2026-11-16 15:18:55,892 - matplotlib.font_manager - DEBUG - findfont: Matching sans\-serif:style=normal:variant=normal:weight=normal:stretch=normal:size=12.0 to DejaVu Sans ('/home/mclotuche/.local/lib/python3.8/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf') with score of 0.050000.
