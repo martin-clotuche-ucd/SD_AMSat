@@ -2,3 +2,80 @@
 venv
 .venv/
 __pycache__/
+
+# ==============================
+# macOS system files
+# ==============================
+.DS_Store
+._*
+__MACOSX/
+.Spotlight-V100/
+.Trashes/
+
+# ==============================
+# Windows system files
+# ==============================
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Python cache and temporary files
+# ==============================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Python virtual environments
+# ==============================
+.venv/
+venv/
+env/
+amsat/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+.jupyter/
+
+# ==============================
+# IDE configuration
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Local credentials
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# Temporary files and archives
+# ==============================
+*.tmp
+*.bak
+*.swp
+*.zip
+
+# ==============================
+# Course material
+# ==============================
+PHYC40870-Course-Manual*.pdf
+
+# ==============================
+# Obsolete root-level figures
+# ==============================
+/time_results.png
