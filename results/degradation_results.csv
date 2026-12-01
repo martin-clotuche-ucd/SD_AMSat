@@ -1,13 +1,13 @@
 file,panel,fraction available,cover,V max (V),V mean (V),V min (V),I max (mA),I mean (mA),% time with current
-solar_slow,+Y,1.0,uncovered,1.82,1.7238297872340431,1.66,6.0,1.0,31.914893617021278
-solar_slow,-Y,1.0,uncovered,1.8,1.7219148936170208,1.66,3.0,0.5531914893617021,34.04255319148936
-solar_one_full_cov_slow,+Y,1.0,uncovered,1.82,1.7323333333333333,1.66,6.0,1.2166666666666666,38.333333333333336
-solar_one_full_cov_slow,-Y,0.0,full,1.6,0.8510000000000001,0.6,0.0,0.0,0.0
-solar_one_half_cov_hor_slow,+Y,1.0,uncovered,1.82,1.72125,1.66,6.0,1.0892857142857142,32.142857142857146
-solar_one_half_cov_hor_slow,-Y,0.5,horizontal,1.7,1.4858928571428573,1.2,0.0,0.0,0.0
-solar_one_half_cov_ver_slow,+Y,1.0,uncovered,1.81,1.7194736842105263,1.66,5.0,0.8596491228070176,31.57894736842105
-solar_one_half_cov_ver_slow,-Y,0.5,vertical,1.68,1.3526315789473686,1.03,0.0,0.0,0.0
-solar_two_half_cov_hor_slow,+Y,0.5,horizontal,1.8,1.6539285714285714,1.44,3.0,0.5535714285714286,28.57142857142857
-solar_two_half_cov_hor_slow,-Y,0.5,horizontal,1.7,1.4778571428571428,1.17,0.0,0.0,0.0
-solar_two_half_cov_ver_slow,+Y,0.5,vertical,1.68,1.3218518518518518,1.02,0.0,0.0,0.0
-solar_two_half_cov_ver_slow,-Y,0.5,vertical,1.68,1.3383333333333336,1.02,0.0,0.0,0.0
+1_solar_slow,+Y,1.0,uncovered,1.82,1.7238297872340431,1.66,6.0,1.0,31.914893617021278
+1_solar_slow,-Y,1.0,uncovered,1.8,1.7219148936170208,1.66,3.0,0.5531914893617021,34.04255319148936
+1_solar_one_full_cov_slow,+Y,1.0,uncovered,1.82,1.7323333333333333,1.66,6.0,1.2166666666666666,38.333333333333336
+1_solar_one_full_cov_slow,-Y,0.0,full,1.6,0.8510000000000001,0.6,0.0,0.0,0.0
+1_solar_one_half_cov_hor_slow,+Y,1.0,uncovered,1.82,1.72125,1.66,6.0,1.0892857142857142,32.142857142857146
+1_solar_one_half_cov_hor_slow,-Y,0.5,horizontal,1.7,1.4858928571428573,1.2,0.0,0.0,0.0
+1_solar_one_half_cov_ver_slow,+Y,1.0,uncovered,1.81,1.7194736842105263,1.66,5.0,0.8596491228070176,31.57894736842105
+1_solar_one_half_cov_ver_slow,-Y,0.5,vertical,1.68,1.3526315789473686,1.03,0.0,0.0,0.0
+1_solar_two_half_cov_hor_slow,+Y,0.5,horizontal,1.8,1.6539285714285714,1.44,3.0,0.5535714285714286,28.57142857142857
+1_solar_two_half_cov_hor_slow,-Y,0.5,horizontal,1.7,1.4778571428571428,1.17,0.0,0.0,0.0
+1_solar_two_half_cov_ver_slow,+Y,0.5,vertical,1.68,1.3218518518518518,1.02,0.0,0.0,0.0
+1_solar_two_half_cov_ver_slow,-Y,0.5,vertical,1.68,1.3383333333333336,1.02,0.0,0.0,0.0
