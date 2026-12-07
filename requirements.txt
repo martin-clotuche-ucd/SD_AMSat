@@ -1,7 +1,8 @@
 numpy
+pandas>=2.0
 matplotlib
-datetime
-paramiko
-ipykernelscipy
+scipy
 astropy
-pandas
+paramiko
+ipykernel
+notebook
